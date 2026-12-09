@@ -1,0 +1,17 @@
+{
+  "name": "x402-spend-guard",
+  "main": "worker.mjs",
+  "compatibility_date": "2026-12-08",
+  "compatibility_flags": [
+    "nodejs_compat"
+  ],
+  "vars": {
+    "PAY_TO": "0x8CDcbCAC0453b1e94aFf0DDB552d409fea6b7F9F"
+  },
+  "observability": {
+    "enabled": true,
+    "logs": {
+      "enabled": true
+    }
+  }
+}
